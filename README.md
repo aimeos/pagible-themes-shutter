@@ -34,7 +34,7 @@ Select *Shutter* as **Theme** in the page properties of the root page; new subpa
 | Element | Description |
 |---------|-------------|
 | Photo showcase | Full screen slideshow of up to twelve crossfading photos with a slow zoom, subtitle, headline, text, up to two buttons, frame counter, captions from the file descriptions and a pause button. For visitors who prefer reduced motion, it starts paused without zoom |
-| Portfolio series | Cover photos of series or projects with title, category, year and link, as an even grid or an editorial layout with staggered sizes; optional category filter buttons |
+| Portfolio series | Cover photos of series or projects with title, category, year and link, as an even grid or an editorial layout with rows of a wide and a portrait photo on alternating sides; optional category filter buttons |
 | Featured photo | One photo shown full width or next to its story, with camera, lens, settings, location and year as EXIF strip |
 | Gallery | Photos as masonry, justified rows or a horizontally scrolling filmstrip; each photo opens in a full screen lightbox with captions, frame counter and arrow key navigation |
 
